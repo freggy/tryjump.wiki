@@ -1,3 +1,4 @@
+# Table of Contents
 * Home
 
 **Configuration Guide**
