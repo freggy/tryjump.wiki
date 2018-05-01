@@ -8,7 +8,7 @@ Downloads
 Contributing
 ------------
 
-If you want to contribute to this project, please follow the conventions found in the project's (README)[https://github.com/Freggy/tryjump/blob/master/README.md].
+If you want to contribute to this project, please follow the conventions found in the project's [README](https://github.com/Freggy/tryjump/blob/master/README.md).
 
 Reporting an Issue
 ------------------
