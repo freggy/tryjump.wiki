@@ -6,4 +6,4 @@
   * [UnitTokens](https://github.com/Freggy/tryjump/wiki/UnitTokens)
 
 ## Developer API
-**TODO**
+* [Selection Strategies](https://github.com/Freggy/tryjump/wiki/Selection-Strategies)
